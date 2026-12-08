@@ -1,5 +1,12 @@
 # 주문의 흔적 최적 전략 계산기
 
+> [!IMPORTANT]
+> 이 저장소는 [maple-calculator](https://github.com/maple-analyzer/maple-calculator)로 옮겼어요. 여기는 더 이상 고치지 않아요.
+>
+> - 웹에서 바로 쓰기: <https://maple-analyzer.github.io/maple-calculator/>
+> - 새 버전 받기: [Releases](https://github.com/maple-analyzer/maple-calculator/releases)
+> - 주문의 흔적 계산기 문서: [crates/jh](https://github.com/maple-analyzer/maple-calculator/blob/main/crates/jh/README.md)
+
 주문의 흔적으로 장비를 전 횟수 성공(예: 방어구 8/0/0)시킬 때, 매 상태에서 **강화를 더 할지,
 순백을 쓸지, 이노로 초기화할지** 골라 줘요. 기준은 기대 흔적 소모량이 가장 작아지는 쪽이에요.
 게임 규칙과 계산 가정은 [docs/info.md](docs/info.md)에 정리돼 있어요.
